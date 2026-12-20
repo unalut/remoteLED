@@ -1,0 +1,17 @@
+# Local working / design files (never committed)
+_working/
+
+# Build & release artifacts (distributed via GitHub Releases)
+/RemoteLED.app/
+/remoteled
+/dist/
+.build/
+*.dmg
+*.zip
+*.pkg
+
+# macOS & editor clutter
+.DS_Store
+._*
+*.swp
+*~
